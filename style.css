@@ -1,0 +1,10 @@
+body{
+    font-family: sans-serif;
+    text-align: center;
+    background-color: rgb(102, 23, 23);
+    color: black;
+}
+header{
+    background-color: #ccc; /*cinza sem graça*/
+    padding: 20px;
+}
