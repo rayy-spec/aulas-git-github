@@ -5,6 +5,7 @@ body{
     color: black;
 }
 header{
-    background-color: #ccc; /*cinza sem graça*/
+    background-color: #607fa0; /*a cor que eu quiser*/
+    color: azure;
     padding: 20px;
 }
